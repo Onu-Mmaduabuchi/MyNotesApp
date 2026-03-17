@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">MyNotes</string>
+    <string name="clear">Clear</string>
+    <string name="notes">Notes</string>
+    <string name="moreOptions">More Options</string>
+    <string name="tasks">Tasks</string>
+    <string name="backArrowIcon">Back Arrow Icon</string>
+    <string name="fabIconDesc">Add FAB button</string>
+    <string name="search">Search</string>
+    <string name="delete">Delete</string>
+    <string name="searchByTitle">Search by title</string>
+    <string name="writeDownYourThought">Write down your thought here</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="cancel_selection">Cancel Selection Mode</string>
+    <string name="enter_task_prompt">Enter task....</string>
+    <string name="changeLayout">Change Layout</string>
+
+    <plurals name="tasks_selected">
+        <item quantity="zero">None Selected</item>
+        <item quantity="one">%d Item Selected</item>
+        <item quantity="other">%d Items Selected</item>
+    </plurals>
+
+    <plurals name="tasks_completed">
+        <item quantity="zero">No Task</item>
+        <item quantity="one">Completed %d Task</item>
+        <item quantity="other">Completed %d Tasks</item>
+    </plurals>
+
+</resources>
