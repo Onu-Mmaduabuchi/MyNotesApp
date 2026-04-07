@@ -27,6 +27,7 @@ import androidx.compose.ui.unit.dp
 import com.example.mynotes.R
 import com.example.mynotes.ui.preview.CustomScreenPreview
 import com.example.mynotes.ui.theme.MyNotesTheme
+import com.example.mynotes.ui.theme.brandColor
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

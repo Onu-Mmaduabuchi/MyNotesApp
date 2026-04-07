@@ -29,6 +29,7 @@ import androidx.compose.ui.unit.sp
 import com.example.mynotes.R
 import com.example.mynotes.ui.preview.CustomScreenPreview
 import com.example.mynotes.ui.theme.MyNotesTheme
+import com.example.mynotes.ui.theme.brandColor
 
 @Composable
 fun AddEditContent(

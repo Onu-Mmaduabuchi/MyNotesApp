@@ -17,6 +17,7 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.currentBackStackEntryAsState
 import com.example.mynotes.R
 import com.example.mynotes.ui.screens.noteAppNav.AppRoute
+import com.example.mynotes.ui.theme.brandColor
 import com.example.mynotes.utils.navigateBottomBar
 
 @Composable

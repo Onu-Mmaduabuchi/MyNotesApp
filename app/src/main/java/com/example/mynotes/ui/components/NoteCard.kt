@@ -28,6 +28,7 @@ import com.example.mynotes.data.mockdata.generateLorem
 import com.example.mynotes.domain.model.Note
 import com.example.mynotes.ui.preview.CustomScreenPreview
 import com.example.mynotes.ui.theme.MyNotesTheme
+import com.example.mynotes.ui.theme.brandColor
 import com.example.mynotes.utils.rememberRelativeTimeDateText
 
 @Composable

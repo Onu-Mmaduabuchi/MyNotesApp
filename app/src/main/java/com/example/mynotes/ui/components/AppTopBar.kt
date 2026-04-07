@@ -49,6 +49,7 @@ import com.example.mynotes.domain.model.LayoutStyle
 import com.example.mynotes.domain.model.MenuIcon
 import com.example.mynotes.ui.screens.task_home.TaskHomeEvent
 import com.example.mynotes.ui.screens.task_home.TaskHomeUiState
+import com.example.mynotes.ui.theme.brandColor
 
 
 @OptIn(ExperimentalMaterial3Api::class)
