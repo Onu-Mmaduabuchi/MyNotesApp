@@ -33,12 +33,12 @@ fun MainBottomBar(
     val isTaskSection = currentRoute == AppRoute.TaskHome.route
 
     val noteItemColor by animateColorAsState(
-        targetValue = if (isNoteSection) Color.Yellow
+        targetValue = if (isNoteSection) MaterialTheme.colorScheme.brandColor
         else MaterialTheme.colorScheme.onSurfaceVariant
     )
 
     val taskItemColor by animateColorAsState(
-        targetValue = if (isTaskSection) Color.Yellow
+        targetValue = if (isTaskSection) MaterialTheme.colorScheme.brandColor
         else MaterialTheme.colorScheme.onSurfaceVariant
     )
 

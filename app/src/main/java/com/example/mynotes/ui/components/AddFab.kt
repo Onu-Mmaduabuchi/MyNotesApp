@@ -24,7 +24,7 @@ fun AddFab(
         Icon(
             imageVector = Icons.Default.Add,
             contentDescription = stringResource(R.string.fabIconDesc),
-            tint = Color.Yellow
+            tint = MaterialTheme.colorScheme.brandColor
         )
     }
 }

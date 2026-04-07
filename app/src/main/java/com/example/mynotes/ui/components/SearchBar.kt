@@ -39,6 +39,7 @@ import androidx.compose.ui.unit.sp
 import com.example.mynotes.R
 import com.example.mynotes.ui.preview.CustomScreenPreview
 import com.example.mynotes.ui.theme.MyNotesTheme
+import com.example.mynotes.ui.theme.brandColor
 
 @Composable
 fun TopArrowBackSearchBar(
@@ -121,7 +122,7 @@ fun MySearchBar(
                 textStyle = TextStyle(fontSize = 14.sp).copy(
                     color = MaterialTheme.colorScheme.onSurface
                 ),
-                cursorBrush = SolidColor(Color.Yellow),
+                cursorBrush = SolidColor(MaterialTheme.colorScheme.brandColor),
                 modifier = Modifier
                     .weight(1f)
                     .onFocusChanged { onFocusChanged(it.isFocused) },

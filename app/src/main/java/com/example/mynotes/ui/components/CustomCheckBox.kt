@@ -29,10 +29,10 @@ fun CustomCheckbox(
             .padding(8.dp)
             .size(21.dp)
             .clip(MaterialTheme.shapes.extraSmall) // This keeps the background inside the corners
-            .background(if (checked) Color.Yellow else Color.Transparent)
+            .background(if (checked) MaterialTheme.colorScheme.brandColor else Color.Transparent)
             .border(
                 width = 2.dp,
-                color = if (checked) Color.Yellow else MaterialTheme.colorScheme.outline,
+                color = if (checked) MaterialTheme.colorScheme.brandColor else MaterialTheme.colorScheme.outline,
                 shape = MaterialTheme.shapes.extraSmall
             )
             .clickable { onCheckedChange() },

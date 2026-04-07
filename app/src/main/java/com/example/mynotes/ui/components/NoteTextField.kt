@@ -54,7 +54,7 @@ fun AddEditContent(
                 fontWeight = FontWeight.Bold,
                 color = MaterialTheme.colorScheme.onSurface
             ),
-            cursorBrush = SolidColor(Color.Yellow),
+            cursorBrush = SolidColor(MaterialTheme.colorScheme.brandColor),
             modifier = Modifier
                 .fillMaxWidth(),
             decorationBox = { innerTextField ->
@@ -104,7 +104,7 @@ fun NoteEditor(
             lineHeight = 24.sp,
             color = MaterialTheme.colorScheme.onSurface
         ),
-        cursorBrush = SolidColor(Color.Yellow),
+        cursorBrush = SolidColor(MaterialTheme.colorScheme.brandColor),
         modifier = modifier
             .fillMaxSize()
             .verticalScroll(scrollState),

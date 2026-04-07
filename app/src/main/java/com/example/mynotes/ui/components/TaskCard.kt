@@ -69,7 +69,7 @@ fun TaskCard(
                     toggleTaskSelection(task.id)
                 }
             ),
-        border = if (isSelected) BorderStroke(width = 2.dp, color = Color.Yellow) else null,
+        border = if (isSelected) BorderStroke(width = 2.dp, color = MaterialTheme.colorScheme.brandColor) else null,
         colors = CardDefaults.cardColors(
             containerColor = if (isSelected)
                 MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.8f)

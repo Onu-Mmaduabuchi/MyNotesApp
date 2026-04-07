@@ -51,7 +51,7 @@ fun ItemCardView(
             ),
         shape = RoundedCornerShape(12.dp),
         elevation = CardDefaults.cardElevation(4.dp),
-        border = if (isSelected) BorderStroke(width = 2.dp, color = Color.Yellow) else null,
+        border = if (isSelected) BorderStroke(width = 2.dp, color = MaterialTheme.colorScheme.brandColor) else null,
         colors = CardDefaults.cardColors(
             containerColor = MaterialTheme.colorScheme.surfaceVariant
         )
@@ -117,7 +117,7 @@ fun ItemGridView(
 //            .padding(4.dp), // Smaller outer padding for grid density
         shape = RoundedCornerShape(12.dp),
         elevation = CardDefaults.cardElevation(2.dp),
-        border = if (isSelected) BorderStroke(width = 2.dp, color = Color.Yellow) else null,
+        border = if (isSelected) BorderStroke(width = 2.dp, color = MaterialTheme.colorScheme.brandColor) else null,
         colors = CardDefaults.cardColors(
             containerColor = MaterialTheme.colorScheme.surfaceVariant
         )
@@ -178,7 +178,7 @@ fun ItemListView(
             )
             .border(
                 width = if (isSelected) 2.dp else 0.dp,
-                color = if (isSelected) Color.Yellow else Color.Transparent,
+                color = if (isSelected) MaterialTheme.colorScheme.brandColor else Color.Transparent,
                 shape = RoundedCornerShape(8.dp)
             )
             .padding(12.dp),

@@ -279,7 +279,7 @@ fun NoteScreenTopAppBar(
 
                                         // Define the color based on selection
                                         val tintColor = if (isActive) {
-                                            Color.Yellow // Or MaterialTheme.colorScheme.primary
+                                            MaterialTheme.colorScheme.brandColor // Or MaterialTheme.colorScheme.primary
                                         } else {
                                             MaterialTheme.colorScheme.onSurface
                                         }

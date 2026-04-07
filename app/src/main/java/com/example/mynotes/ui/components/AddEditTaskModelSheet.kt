@@ -89,9 +89,9 @@ fun AddEditTaskSheetContent(
                 onClick = onSave,
                 enabled = text.isNotBlank(),
                 colors = ButtonDefaults.buttonColors(
-                    containerColor = Color.Yellow,
+                    containerColor = MaterialTheme.colorScheme.brandColor,
                     contentColor = Color.Black,
-                    disabledContainerColor = Color.Yellow.copy(alpha = 0.3f),
+                    disabledContainerColor = MaterialTheme.colorScheme.brandColor.copy(alpha = 0.3f),
                     disabledContentColor = Color.Black.copy(alpha = 0.3f)
                 ),
                 modifier = Modifier.wrapContentSize()
@@ -121,9 +121,9 @@ fun BottomModalSheet(modifier: Modifier = Modifier) {
                 Button(
                     onClick = {},
                     colors = ButtonDefaults.buttonColors(
-                        containerColor = Color.Yellow.copy(alpha = 0.7f),          // background color
+                        containerColor = MaterialTheme.colorScheme.brandColor.copy(alpha = 0.7f),          // background color
                         contentColor = Color.Black.copy(alpha = 0.7f),           // text/icon color
-                        disabledContainerColor = Color.Yellow.copy(alpha = 0.3f),  // background when disabled
+                        disabledContainerColor = MaterialTheme.colorScheme.brandColor.copy(alpha = 0.3f),  // background when disabled
                         disabledContentColor = Color.Black.copy(alpha = 0.3f) // text/icon when disabled
                     ),
                     modifier = Modifier.wrapContentSize()
@@ -135,9 +135,9 @@ fun BottomModalSheet(modifier: Modifier = Modifier) {
                     onClick = {},
                     enabled = false,
                     colors = ButtonDefaults.buttonColors(
-                        containerColor = Color.Yellow.copy(alpha = 0.7f),          // background color
+                        containerColor = MaterialTheme.colorScheme.brandColor.copy(alpha = 0.7f),          // background color
                         contentColor = Color.Black.copy(alpha = 0.7f),           // text/icon color
-                        disabledContainerColor = Color.Yellow.copy(alpha = 0.3f),  // background when disabled
+                        disabledContainerColor = MaterialTheme.colorScheme.brandColor.copy(alpha = 0.3f),  // background when disabled
                         disabledContentColor = Color.Black.copy(alpha = 0.3f) // text/icon when disabled
                     ),
                     modifier = Modifier.wrapContentSize()
